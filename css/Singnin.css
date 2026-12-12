@@ -1,0 +1,10 @@
+.auth-layout { min-height: calc(100vh - 82px); padding: 48px 0; display: grid; align-items: center; }
+.auth-container { display: grid; place-items: center; }
+.auth-card { width: min(520px, 100%); background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 30px; box-shadow: var(--shadow); }
+.auth-card h1 { color: var(--primary); margin: 4px 0 8px; }
+[data-theme="dark"] .auth-card h1 { color: #f2c84b; }
+.auth-card > p { color: var(--muted); }
+.auth-card .form-group { margin-top: 12px; }
+.auth-button { width: 100%; margin-top: 18px; }
+.auth-link { text-align: center; margin-bottom: 0; }
+.auth-link a { color: var(--primary); font-weight: 800; }

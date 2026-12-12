@@ -1,0 +1,3 @@
+ol { padding-left: 22px; }
+.grid.grid-2 { align-items: start; }
+@media (max-width: 620px) { .grid.grid-2 { grid-template-columns: 1fr; } }

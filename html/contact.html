@@ -1,18 +1,370 @@
-<!doctype html>
+```html
+<!DOCTYPE html>
 <html lang="en">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Contact Us | Nibrete Buzuneh School</title><link rel="stylesheet" href="../css/main.css"><link rel="stylesheet" href="../css/contact.css"></head>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Us | Nibrete Buzuneh School</title>
+
+    <!-- External CSS files -->
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="stylesheet" href="../css/contact.css">
+</head>
+
 <body>
-<a class="skip-link" href="#main-content">Skip to main content</a>
-<header class="site-header"><div class="container header-inner"><a class="brand" href="index.html"><img src="../images/logo.png" alt="School logo"><span class="brand-copy"><strong>Nibrete Buzuneh</strong><span>Secondary &amp; Preparatory School</span></span></a><div class="nav-wrap"><nav class="main-nav" aria-label="Main navigation"><a class="search-source" href="index.html" data-i18n="Home">Home</a><a class="search-source" href="about.html" data-i18n="About">About</a><a class="search-source" href="academics.html" data-i18n="Academics">Academics</a><a class="search-source" href="teachers.html" data-i18n="Teachers">Teachers</a><a class="search-source" href="students.html" data-i18n="Students">Students</a><a class="search-source" href="news.html" data-i18n="News">News</a><a class="search-source" href="gallery.html" data-i18n="Gallery">Gallery</a><a class="search-source" href="admission.html" data-i18n="Admission">Admission</a><a class="active search-source" href="contact.html" data-i18n="Contact">Contact</a><a class="search-source" href="login.html" data-i18n="Login">Login</a></nav><div class="header-actions"><button class="icon-button" type="button" data-search-toggle aria-label="Search" aria-expanded="false">⌕</button><button class="icon-button" type="button" data-language-toggle aria-label="Change language">አማ</button><button class="icon-button" type="button" data-theme-toggle aria-label="Toggle theme">☾</button><button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false">☰</button></div></div><div class="search-panel" role="search"><label for="site-search">Search pages</label><input id="site-search" type="search" placeholder="Type a page name"><div class="search-results"></div></div></div></header>
-<main id="main-content"><section class="page-hero"><div class="container"><div class="breadcrumb">Home / Contact Us</div><h1 data-i18n="Contact">Contact Us</h1><p>Contact information and a validated frontend message form.</p></div></section>
-<section class="section"><div class="container grid grid-2">
-<div><div class="section-heading"><p class="eyebrow">Get in Touch</p><h2>School Contact Information</h2></div><article class="card"><p><strong>Address:</strong> Verifiable school address is required.</p><p><strong>Telephone:</strong> Verifiable telephone number is required.</p><p><strong>Email:</strong> Verifiable school email is required.</p></article></div>
-<form id="contact-form" class="card" novalidate><h2>Send a Message</h2><div id="contact-status" role="status"></div><div class="form-grid">
-<div class="form-group"><label for="contact-name">Full name *</label><input class="form-control" id="contact-name" name="fullName" required><span class="form-error" data-error-for="contact-name"></span></div>
-<div class="form-group"><label for="contact-email">Email *</label><input class="form-control" id="contact-email" name="email" type="email" required><span class="form-error" data-error-for="contact-email"></span></div>
-<div class="form-group full"><label for="subject">Subject *</label><input class="form-control" id="subject" name="subject" required><span class="form-error" data-error-for="subject"></span></div>
-<div class="form-group full"><label for="message">Message *</label><textarea class="form-control" id="message" name="message" rows="6" required></textarea><span class="form-error" data-error-for="message"></span></div>
-</div><div class="form-actions"><button class="btn btn-primary" type="submit">Send Message</button><button class="btn btn-secondary" type="reset">Clear</button></div></form>
-</div></section></main>
-<footer class="site-footer"><div class="container"><div class="footer-grid"><div><h3>Nibrete Buzuneh School</h3><p>Secondary and Preparatory Education</p></div><div><h3>Quick Links</h3><div class="footer-links"><a href="admission.html">Admission</a><a href="gallery.html">Gallery</a></div></div><div><h3>Frontend Notice</h3><p>No message is transmitted by this form.</p></div></div><div class="copyright">&copy; <span data-year></span> Nibrete Buzuneh School</div></div></footer>
-<script src="../javascript/main.js"></script><script src="../javascript/contact.js"></script></body></html>
+
+    <!-- Skip Link -->
+    <a class="skip-link" href="#main-content">
+        Skip to main content
+    </a>
+
+
+    <!-- Header Section -->
+    <header class="site-header">
+
+        <div class="container header-inner">
+
+            <!-- School Logo and Name -->
+            <a class="brand" href="index.html">
+
+                <img src="../images/logo.png" alt="School Logo">
+
+                <span class="brand-copy">
+                    <strong>Nibrete Buzuneh</strong>
+                    <span>Secondary & Preparatory School</span>
+                </span>
+
+            </a>
+
+
+            <!-- Navigation Menu -->
+            <div class="nav-wrap">
+
+                <nav class="main-nav" aria-label="Main navigation">
+
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="academics.html">Academics</a>
+                    <a href="teachers.html">Teachers</a>
+                    <a href="students.html">Students</a>
+                    <a href="news.html">News</a>
+                    <a href="gallery.html">Gallery</a>
+                    <a href="admission.html">Admission</a>
+                    <a href="contact.html" class="active">Contact</a>
+                    <a href="login.html">Login</a>
+
+                </nav>
+
+
+                <!-- Header Buttons -->
+                <div class="header-actions">
+
+                    <button class="icon-button" type="button"
+                        data-search-toggle aria-label="Search">
+                        ⌕
+                    </button>
+
+                    <button class="icon-button" type="button"
+                        data-language-toggle aria-label="Change language">
+                        አማ
+                    </button>
+
+                    <button class="icon-button" type="button"
+                        data-theme-toggle aria-label="Change theme">
+                        ☾
+                    </button>
+
+                    <button class="menu-toggle" type="button"
+                        aria-label="Open menu">
+                        ☰
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- Search Box -->
+            <div class="search-panel" role="search">
+
+                <label for="site-search">Search pages</label>
+
+                <input type="search" id="site-search"
+                    placeholder="Search for a page">
+
+                <div class="search-results"></div>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- Main Content -->
+    <main id="main-content">
+
+
+        <!-- Page Introduction -->
+        <section class="page-hero">
+
+            <div class="container">
+
+                <div class="breadcrumb">Home / Contact Us</div>
+
+                <h1>Contact Us</h1>
+
+                <p>
+                    Do you have a question or need more information?
+                    Feel free to contact our school.
+                </p>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- Contact Information and Message Form -->
+        <section class="section">
+
+            <div class="container grid grid-2">
+
+
+                <!-- School Contact Information -->
+                <div>
+
+                    <div class="section-heading">
+
+                        <p class="eyebrow">Get in Touch</p>
+
+                        <h2>Contact Information</h2>
+
+                        <p>
+                            You can contact the school administration
+                            for questions about education, admission,
+                            and other school activities.
+                        </p>
+
+                    </div>
+
+
+                    <article class="card">
+
+                        <h3>School Information</h3>
+
+                        <p>
+                            <strong>Address:</strong>
+                            Contact the school for its location.
+                        </p>
+
+                        <p>
+                            <strong>Telephone:</strong>
+                            Contact the school administration.
+                        </p>
+
+                        <p>
+                            <strong>Email:</strong>
+                            Contact the school for its official email.
+                        </p>
+
+                    </article>
+
+                </div>
+
+
+
+                <!-- Contact Form -->
+                <form id="contact-form" class="card" novalidate>
+
+                    <h2>Send Us a Message</h2>
+
+                    <p>
+                        Fill in the form below and write your message.
+                    </p>
+
+                    <div id="contact-status" role="status"></div>
+
+
+                    <div class="form-grid">
+
+
+                        <!-- Full Name -->
+                        <div class="form-group">
+
+                            <label for="contact-name">Full Name *</label>
+
+                            <input type="text"
+                                class="form-control"
+                                id="contact-name"
+                                name="fullName"
+                                placeholder="Enter your full name"
+                                required>
+
+                            <span class="form-error"
+                                data-error-for="contact-name"></span>
+
+                        </div>
+
+
+
+                        <!-- Email -->
+                        <div class="form-group">
+
+                            <label for="contact-email">Email Address *</label>
+
+                            <input type="email"
+                                class="form-control"
+                                id="contact-email"
+                                name="email"
+                                placeholder="Enter your email address"
+                                required>
+
+                            <span class="form-error"
+                                data-error-for="contact-email"></span>
+
+                        </div>
+
+
+
+                        <!-- Subject -->
+                        <div class="form-group full">
+
+                            <label for="subject">Subject *</label>
+
+                            <input type="text"
+                                class="form-control"
+                                id="subject"
+                                name="subject"
+                                placeholder="Enter message subject"
+                                required>
+
+                            <span class="form-error"
+                                data-error-for="subject"></span>
+
+                        </div>
+
+
+
+                        <!-- Message -->
+                        <div class="form-group full">
+
+                            <label for="message">Your Message *</label>
+
+                            <textarea
+                                class="form-control"
+                                id="message"
+                                name="message"
+                                rows="6"
+                                placeholder="Write your message here..."
+                                required></textarea>
+
+                            <span class="form-error"
+                                data-error-for="message"></span>
+
+                        </div>
+
+
+                    </div>
+
+
+
+                    <!-- Form Buttons -->
+                    <div class="form-actions">
+
+                        <button class="btn btn-primary" type="submit">
+                            Send Message
+                        </button>
+
+                        <button class="btn btn-secondary" type="reset">
+                            Clear Form
+                        </button>
+
+                    </div>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- Footer Section -->
+    <footer class="site-footer">
+
+        <div class="container">
+
+            <div class="footer-grid">
+
+
+                <!-- School Information -->
+                <div>
+
+                    <h3>Nibrete Buzuneh School</h3>
+
+                    <p>
+                        Secondary and Preparatory Education.
+                        Helping students build a better future.
+                    </p>
+
+                </div>
+
+
+                <!-- Quick Links -->
+                <div>
+
+                    <h3>Quick Links</h3>
+
+                    <div class="footer-links">
+
+                        <a href="admission.html">Admission</a>
+                        <a href="gallery.html">Gallery</a>
+                        <a href="about.html">About Us</a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Additional Information -->
+                <div>
+
+                    <h3>Contact Information</h3>
+
+                    <p>
+                        Visit the school administration
+                        for more information.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- Copyright -->
+            <div class="copyright">
+
+                &copy; <span data-year></span>
+                Nibrete Buzuneh School. All Rights Reserved.
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+
+    <!-- External JavaScript files -->
+    <script src="../javascript/main.js"></script>
+    <script src="../javascript/contact.js"></script>
+
+</body>
+</html>
+```

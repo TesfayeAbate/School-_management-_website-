@@ -1,103 +1,341 @@
-<!doctype html>
+```html
+<!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Nibrete Buzuneh Secondary and Preparatory School website">
-  <title>Home | Nibrete Buzuneh School</title>
-  <link rel="stylesheet" href="../css/main.css">
-  <link rel="stylesheet" href="../css/index.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Welcome to Nibrete Buzuneh Secondary and Preparatory School">
+
+    <title>Home | Nibrete Buzuneh School</title>
+
+    <!-- External CSS files -->
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="stylesheet" href="../css/index.css">
 </head>
+
 <body>
-  <a class="skip-link" href="#main-content">Skip to main content</a>
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="index.html" aria-label="School home">
-        <img src="../images/logo.png" alt="Nibrete Buzuneh School logo">
-        <span class="brand-copy"><strong>Nibrete Buzuneh</strong><span>Secondary &amp; Preparatory School</span></span>
-      </a>
-      <div class="nav-wrap">
-        <nav class="main-nav" aria-label="Main navigation">
-          <a class="active search-source" href="index.html" data-i18n="Home">Home</a>
-          <a class="search-source" href="about.html" data-i18n="About">About</a>
-          <a class="search-source" href="academics.html" data-i18n="Academics">Academics</a>
-          <a class="search-source" href="teachers.html" data-i18n="Teachers">Teachers</a>
-          <a class="search-source" href="students.html" data-i18n="Students">Students</a>
-          <a class="search-source" href="news.html" data-i18n="News">News</a>
-          <a class="search-source" href="gallery.html" data-i18n="Gallery">Gallery</a>
-          <a class="search-source" href="admission.html" data-i18n="Admission">Admission</a>
-          <a class="search-source" href="contact.html" data-i18n="Contact">Contact</a>
-          <a class="search-source" href="login.html" data-i18n="Login">Login</a>
-        </nav>
-        <div class="header-actions">
-          <button class="icon-button" type="button" data-search-toggle aria-label="Search" aria-expanded="false">⌕</button>
-          <button class="icon-button" type="button" data-language-toggle aria-label="Change language">አማ</button>
-          <button class="icon-button" type="button" data-theme-toggle aria-label="Toggle theme">☾</button>
-          <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false">☰</button>
-        </div>
-      </div>
-      <div class="search-panel" role="search">
-        <label for="site-search">Search pages</label>
-        <input id="site-search" type="search" placeholder="Type a page name">
-        <div class="search-results" aria-live="polite"></div>
-      </div>
-    </div>
-  </header>
 
-  <main id="main-content">
-    <section class="hero">
-      <div class="container hero-inner">
-        <div class="hero-copy">
-          <p class="eyebrow" data-i18n="Welcome">Welcome</p>
-          <h1>Nibrete Buzuneh Secondary and Preparatory School</h1>
-          <p>Learning, character, and opportunity for every student.</p>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="admission.html">Apply for Admission</a>
-            <a class="btn btn-outline" href="about.html" data-i18n="Learn More">Learn More</a>
-          </div>
-        </div>
-      </div>
-    </section>
+    <!-- Skip Link -->
+    <a class="skip-link" href="#main-content">Skip to main content</a>
 
-    <section class="section section-muted">
-      <div class="container">
-        <div class="section-heading">
-          <p class="eyebrow">Our School</p>
-          <h2>Education for a confident future</h2>
-          <p>Our school community supports academic growth, practical skills, discipline, and responsible citizenship.</p>
-        </div>
-        <div class="grid grid-3">
-          <article class="card"><h3>Secondary Education</h3><p>Grades 9 and 10 with a structured program in core academic subjects.</p><a class="btn btn-secondary" href="academics.html">View Academics</a></article>
-          <article class="card"><h3>Preparatory Education</h3><p>Grades 11 and 12 with Natural and Social Science stream options.</p><a class="btn btn-secondary" href="academics.html">Explore Streams</a></article>
-          <article class="card"><h3>Student Community</h3><p>Classroom learning, school activities, and opportunities for personal development.</p><a class="btn btn-secondary" href="students.html">Student Life</a></article>
-        </div>
-      </div>
-    </section>
 
-    <section class="section">
-      <div class="container feature-layout">
-        <img src="../images/school-building.jpg" alt="Illustrative view of the school campus">
-        <div>
-          <p class="eyebrow">About Our Community</p>
-          <h2>Where students grow, learn, and lead</h2>
-          <p>Nibrete Buzuneh Secondary and Preparatory School provides an organized learning environment that values knowledge, respect, and service.</p>
-          <a class="btn btn-primary" href="about.html">Discover Our Story</a>
-        </div>
-      </div>
-    </section>
-  </main>
+    <!-- Header Section -->
+    <header class="site-header">
 
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
-        <div><h3>Nibrete Buzuneh School</h3><p>Secondary and Preparatory Education</p></div>
-        <div><h3>Quick Links</h3><div class="footer-links"><a href="about.html">About Us</a><a href="academics.html">Academics</a><a href="admission.html">Admission</a><a href="gallery.html">Gallery</a></div></div>
-        <div><h3>Contact</h3><p>School contact details should be verified before publication.</p></div>
-      </div>
-      <div class="copyright">&copy; <span data-year></span> Nibrete Buzuneh School</div>
-    </div>
-  </footer>
-  <script src="../javascript/main.js"></script>
-  <script src="../javascript/index.js"></script>
+        <div class="container header-inner">
+
+            <!-- School Logo and Name -->
+            <a class="brand" href="index.html" aria-label="School home">
+
+                <img src="../images/logo.png" alt="School Logo">
+
+                <span class="brand-copy">
+                    <strong>Nibrete Buzuneh</strong>
+                    <span>Secondary & Preparatory School</span>
+                </span>
+
+            </a>
+
+
+            <!-- Navigation Menu -->
+            <div class="nav-wrap">
+
+                <nav class="main-nav" aria-label="Main navigation">
+
+                    <a href="index.html" class="active">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="academics.html">Academics</a>
+                    <a href="teachers.html">Teachers</a>
+                    <a href="students.html">Students</a>
+                    <a href="news.html">News</a>
+                    <a href="gallery.html">Gallery</a>
+                    <a href="admission.html">Admission</a>
+                    <a href="contact.html">Contact</a>
+                    <a href="login.html">Login</a>
+
+                </nav>
+
+
+                <!-- Header Buttons -->
+                <div class="header-actions">
+
+                    <button class="icon-button" type="button"
+                        data-search-toggle aria-label="Search">
+                        ⌕
+                    </button>
+
+                    <button class="icon-button" type="button"
+                        data-language-toggle aria-label="Change language">
+                        አማ
+                    </button>
+
+                    <button class="icon-button" type="button"
+                        data-theme-toggle aria-label="Change theme">
+                        ☾
+                    </button>
+
+                    <button class="menu-toggle" type="button"
+                        aria-label="Open menu">
+                        ☰
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- Search Box -->
+            <div class="search-panel" role="search">
+
+                <label for="site-search">Search pages</label>
+
+                <input type="search" id="site-search"
+                    placeholder="Search for a page">
+
+                <div class="search-results" aria-live="polite"></div>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- Main Content -->
+    <main id="main-content">
+
+
+        <!-- Welcome Section -->
+        <section class="hero">
+
+            <div class="container hero-inner">
+
+                <div class="hero-copy">
+
+                    <p class="eyebrow">Welcome to Our School</p>
+
+                    <h1>
+                        Nibrete Buzuneh Secondary and Preparatory School
+                    </h1>
+
+                    <p>
+                        We provide a good learning environment where
+                        students can learn, grow, and prepare for the future.
+                    </p>
+
+                    <div class="hero-actions">
+
+                        <a href="admission.html" class="btn btn-primary">
+                            Apply for Admission
+                        </a>
+
+                        <a href="about.html" class="btn btn-outline">
+                            Learn More
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- Our School Section -->
+        <section class="section section-muted">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <p class="eyebrow">Our School</p>
+
+                    <h2>Welcome to Our Learning Community</h2>
+
+                    <p>
+                        Our school helps students gain knowledge,
+                        develop good behavior, and build the skills
+                        they need for their future.
+                    </p>
+
+                </div>
+
+
+                <div class="grid grid-3">
+
+
+                    <!-- Secondary Education -->
+                    <article class="card">
+
+                        <h3>Secondary Education</h3>
+
+                        <p>
+                            We provide education for Grade 9 and Grade 10
+                            students to help them improve their knowledge
+                            and academic skills.
+                        </p>
+
+                        <a href="academics.html" class="btn btn-secondary">
+                            View Academics
+                        </a>
+
+                    </article>
+
+
+                    <!-- Preparatory Education -->
+                    <article class="card">
+
+                        <h3>Preparatory Education</h3>
+
+                        <p>
+                            Grade 11 and Grade 12 students can follow
+                            Natural Science or Social Science programs.
+                        </p>
+
+                        <a href="academics.html" class="btn btn-secondary">
+                            Explore Programs
+                        </a>
+
+                    </article>
+
+
+                    <!-- Student Life -->
+                    <article class="card">
+
+                        <h3>Student Life</h3>
+
+                        <p>
+                            Students participate in classroom activities,
+                            school events, and other activities that
+                            help them develop their skills.
+                        </p>
+
+                        <a href="students.html" class="btn btn-secondary">
+                            Student Life
+                        </a>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- About Our School Section -->
+        <section class="section">
+
+            <div class="container feature-layout">
+
+                <img src="../images/school-building.jpg"
+                    alt="Nibrete Buzuneh School building">
+
+                <div>
+
+                    <p class="eyebrow">About Our School</p>
+
+                    <h2>A Place to Learn and Grow</h2>
+
+                    <p>
+                        Nibrete Buzuneh Secondary and Preparatory School
+                        is committed to helping students achieve their
+                        educational goals. We encourage students to work
+                        hard, respect others, and become responsible
+                        members of society.
+                    </p>
+
+                    <a href="about.html" class="btn btn-primary">
+                        About Our School
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- Footer Section -->
+    <footer class="site-footer">
+
+        <div class="container">
+
+            <div class="footer-grid">
+
+
+                <!-- School Information -->
+                <div>
+
+                    <h3>Nibrete Buzuneh School</h3>
+
+                    <p>
+                        Secondary and Preparatory Education.
+                        Building a better future through education.
+                    </p>
+
+                </div>
+
+
+                <!-- Quick Links -->
+                <div>
+
+                    <h3>Quick Links</h3>
+
+                    <div class="footer-links">
+
+                        <a href="about.html">About Us</a>
+                        <a href="academics.html">Academics</a>
+                        <a href="admission.html">Admission</a>
+                        <a href="gallery.html">Gallery</a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Contact Information -->
+                <div>
+
+                    <h3>Contact Us</h3>
+
+                    <p>
+                        For more information about our school,
+                        please contact the school administration.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- Copyright -->
+            <div class="copyright">
+
+                &copy; <span data-year></span>
+                Nibrete Buzuneh School. All Rights Reserved.
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+
+    <!-- External JavaScript files -->
+    <script src="../javascript/main.js"></script>
+    <script src="../javascript/index.js"></script>
+
 </body>
 </html>
+```

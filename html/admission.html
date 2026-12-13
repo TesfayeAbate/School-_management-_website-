@@ -1,24 +1,504 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="en">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Admission | Nibrete Buzuneh School</title><link rel="stylesheet" href="../css/main.css"><link rel="stylesheet" href="../css/admission.css"></head>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Admission | Nibrete Buzuneh School</title>
+
+    <!-- External CSS files -->
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="stylesheet" href="../css/admission.css">
+</head>
+
 <body>
-<a class="skip-link" href="#main-content">Skip to main content</a>
-<header class="site-header"><div class="container header-inner"><a class="brand" href="index.html"><img src="../images/logo.png" alt="School logo"><span class="brand-copy"><strong>Nibrete Buzuneh</strong><span>Secondary &amp; Preparatory School</span></span></a><div class="nav-wrap"><nav class="main-nav" aria-label="Main navigation"><a class="search-source" href="index.html" data-i18n="Home">Home</a><a class="search-source" href="about.html" data-i18n="About">About</a><a class="search-source" href="academics.html" data-i18n="Academics">Academics</a><a class="search-source" href="teachers.html" data-i18n="Teachers">Teachers</a><a class="search-source" href="students.html" data-i18n="Students">Students</a><a class="search-source" href="news.html" data-i18n="News">News</a><a class="search-source" href="gallery.html" data-i18n="Gallery">Gallery</a><a class="active search-source" href="admission.html" data-i18n="Admission">Admission</a><a class="search-source" href="contact.html" data-i18n="Contact">Contact</a><a class="search-source" href="login.html" data-i18n="Login">Login</a></nav><div class="header-actions"><button class="icon-button" type="button" data-search-toggle aria-label="Search" aria-expanded="false">⌕</button><button class="icon-button" type="button" data-language-toggle aria-label="Change language">አማ</button><button class="icon-button" type="button" data-theme-toggle aria-label="Toggle theme">☾</button><button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false">☰</button></div></div><div class="search-panel" role="search"><label for="site-search">Search pages</label><input id="site-search" type="search" placeholder="Type a page name"><div class="search-results"></div></div></div></header>
-<main id="main-content"><section class="page-hero"><div class="container"><div class="breadcrumb">Home / Admission</div><h1 data-i18n="Admission">Admission</h1><p>Admission information and a validated frontend inquiry form.</p></div></section>
-<section class="section"><div class="container grid grid-2">
-<div><div class="section-heading"><p class="eyebrow">How to Apply</p><h2>Admission Process</h2></div><ol><li>Complete the application form.</li><li>Prepare academic records and required supporting documents.</li><li>Submit records according to the school's official admission notice.</li><li>Wait for confirmation from the school administration.</li></ol><div class="notice">Requirements and deadlines must be confirmed with the school before submission.</div></div>
-<form id="admission-form" class="card" novalidate><h2>Admission Inquiry</h2><div id="admission-status" role="status"></div><div class="form-grid">
-<div class="form-group"><label for="full-name">Full name *</label><input class="form-control" id="full-name" name="fullName" required><span class="form-error" data-error-for="full-name"></span></div>
-<div class="form-group"><label for="gender">Gender *</label><select class="form-control" id="gender" name="gender" required><option value="">Choose</option><option>Female</option><option>Male</option></select><span class="form-error" data-error-for="gender"></span></div>
-<div class="form-group"><label for="birth-date">Birth date *</label><input class="form-control" id="birth-date" name="birthDate" type="date" required><span class="form-error" data-error-for="birth-date"></span></div>
-<div class="form-group"><label for="email">Email *</label><input class="form-control" id="email" name="email" type="email" required><span class="form-error" data-error-for="email"></span></div>
-<div class="form-group"><label for="phone">Phone number *</label><input class="form-control" id="phone" name="phone" type="tel" required><span class="form-error" data-error-for="phone"></span></div>
-<div class="form-group"><label for="grade">Grade applying *</label><select class="form-control" id="grade" name="grade" required><option value="">Choose grade</option><option value="9">Grade 9</option><option value="10">Grade 10</option><option value="11">Grade 11</option><option value="12">Grade 12</option></select><span class="form-error" data-error-for="grade"></span></div>
-<div class="form-group full hidden" id="stream-group"><label for="stream">Stream *</label><select class="form-control" id="stream" name="stream"><option value="">Choose stream</option><option>Natural Science</option><option>Social Science</option></select><span class="form-error" data-error-for="stream"></span></div>
-<div class="form-group"><label for="emergency-name">Emergency contact name *</label><input class="form-control" id="emergency-name" name="emergencyName" required><span class="form-error" data-error-for="emergency-name"></span></div>
-<div class="form-group"><label for="relationship">Emergency contact relationship *</label><input class="form-control" id="relationship" name="relationship" required><span class="form-error" data-error-for="relationship"></span></div>
-<div class="form-group full"><label for="emergency-phone">Emergency contact phone *</label><input class="form-control" id="emergency-phone" name="emergencyPhone" type="tel" required><span class="form-error" data-error-for="emergency-phone"></span></div>
-</div><div class="form-actions"><button class="btn btn-primary" type="submit">Submit</button><button class="btn btn-secondary" type="reset">Clear</button></div></form>
-</div></section></main>
-<footer class="site-footer"><div class="container"><div class="footer-grid"><div><h3>Nibrete Buzuneh School</h3><p>Secondary and Preparatory Education</p></div><div><h3>Links</h3><div class="footer-links"><a href="academics.html">Academics</a><a href="contact.html">Contact</a></div></div><div><h3>Note</h3><p>This is a frontend demonstration form.</p></div></div><div class="copyright">&copy; <span data-year></span> Nibrete Buzuneh School</div></div></footer>
-<script src="../javascript/main.js"></script><script src="../javascript/admission.js"></script></body></html>
+
+    <!-- Skip Link -->
+    <a class="skip-link" href="#main-content">
+        Skip to main content
+    </a>
+
+
+    <!-- Header Section -->
+    <header class="site-header">
+
+        <div class="container header-inner">
+
+            <!-- School Logo and Name -->
+            <a class="brand" href="index.html">
+
+                <img src="../images/logo.png" alt="School Logo">
+
+                <span class="brand-copy">
+                    <strong>Nibrete Buzuneh</strong>
+                    <span>Secondary & Preparatory School</span>
+                </span>
+
+            </a>
+
+
+            <!-- Navigation Menu -->
+            <div class="nav-wrap">
+
+                <nav class="main-nav" aria-label="Main navigation">
+
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="academics.html">Academics</a>
+                    <a href="teachers.html">Teachers</a>
+                    <a href="students.html">Students</a>
+                    <a href="news.html">News</a>
+                    <a href="gallery.html">Gallery</a>
+                    <a href="admission.html" class="active">Admission</a>
+                    <a href="contact.html">Contact</a>
+                    <a href="login.html">Login</a>
+
+                </nav>
+
+
+                <!-- Header Buttons -->
+                <div class="header-actions">
+
+                    <button class="icon-button" type="button"
+                        data-search-toggle aria-label="Search">
+                        ⌕
+                    </button>
+
+                    <button class="icon-button" type="button"
+                        data-language-toggle aria-label="Change language">
+                        አማ
+                    </button>
+
+                    <button class="icon-button" type="button"
+                        data-theme-toggle aria-label="Change theme">
+                        ☾
+                    </button>
+
+                    <button class="menu-toggle" type="button"
+                        aria-label="Open menu">
+                        ☰
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- Search Box -->
+            <div class="search-panel" role="search">
+
+                <label for="site-search">Search pages</label>
+
+                <input type="search" id="site-search"
+                    placeholder="Search for a page">
+
+                <div class="search-results"></div>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- Main Content -->
+    <main id="main-content">
+
+
+        <!-- Page Introduction -->
+        <section class="page-hero">
+
+            <div class="container">
+
+                <div class="breadcrumb">Home / Admission</div>
+
+                <h1>School Admission</h1>
+
+                <p>
+                    Are you interested in joining our school?
+                    Find out how to apply for admission.
+                </p>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- Admission Information and Form -->
+        <section class="section">
+
+            <div class="container grid grid-2">
+
+
+                <!-- Admission Process -->
+                <div>
+
+                    <div class="section-heading">
+
+                        <p class="eyebrow">How to Join Us</p>
+
+                        <h2>Admission Process</h2>
+
+                        <p>
+                            Follow these simple steps to apply
+                            for admission to our school.
+                        </p>
+
+                    </div>
+
+
+                    <ol>
+
+                        <li>
+                            Fill out the admission application form.
+                        </li>
+
+                        <li>
+                            Prepare your previous school records
+                            and other required documents.
+                        </li>
+
+                        <li>
+                            Submit your application to the school
+                            administration.
+                        </li>
+
+                        <li>
+                            Wait for the school to contact you
+                            about your application.
+                        </li>
+
+                    </ol>
+
+
+                    <div class="notice">
+
+                        Please contact the school administration
+                        to get information about admission dates
+                        and required documents.
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- Admission Form -->
+                <form id="admission-form" class="card" novalidate>
+
+                    <h2>Admission Application Form</h2>
+
+                    <div id="admission-status" role="status"></div>
+
+
+                    <div class="form-grid">
+
+
+                        <!-- Student Name -->
+                        <div class="form-group">
+
+                            <label for="full-name">Full Name *</label>
+
+                            <input type="text"
+                                class="form-control"
+                                id="full-name"
+                                name="fullName"
+                                placeholder="Enter your full name"
+                                required>
+
+                            <span class="form-error"
+                                data-error-for="full-name"></span>
+
+                        </div>
+
+
+
+                        <!-- Gender -->
+                        <div class="form-group">
+
+                            <label for="gender">Gender *</label>
+
+                            <select class="form-control"
+                                id="gender" name="gender" required>
+
+                                <option value="">Select gender</option>
+                                <option value="Female">Female</option>
+                                <option value="Male">Male</option>
+
+                            </select>
+
+                            <span class="form-error"
+                                data-error-for="gender"></span>
+
+                        </div>
+
+
+
+                        <!-- Birth Date -->
+                        <div class="form-group">
+
+                            <label for="birth-date">Date of Birth *</label>
+
+                            <input type="date"
+                                class="form-control"
+                                id="birth-date"
+                                name="birthDate"
+                                required>
+
+                            <span class="form-error"
+                                data-error-for="birth-date"></span>
+
+                        </div>
+
+
+
+                        <!-- Email -->
+                        <div class="form-group">
+
+                            <label for="email">Email Address *</label>
+
+                            <input type="email"
+                                class="form-control"
+                                id="email"
+                                name="email"
+                                placeholder="Enter your email"
+                                required>
+
+                            <span class="form-error"
+                                data-error-for="email"></span>
+
+                        </div>
+
+
+
+                        <!-- Phone -->
+                        <div class="form-group">
+
+                            <label for="phone">Phone Number *</label>
+
+                            <input type="tel"
+                                class="form-control"
+                                id="phone"
+                                name="phone"
+                                placeholder="Enter your phone number"
+                                required>
+
+                            <span class="form-error"
+                                data-error-for="phone"></span>
+
+                        </div>
+
+
+
+                        <!-- Grade -->
+                        <div class="form-group">
+
+                            <label for="grade">Grade Applying For *</label>
+
+                            <select class="form-control"
+                                id="grade" name="grade" required>
+
+                                <option value="">Select grade</option>
+                                <option value="9">Grade 9</option>
+                                <option value="10">Grade 10</option>
+                                <option value="11">Grade 11</option>
+                                <option value="12">Grade 12</option>
+
+                            </select>
+
+                            <span class="form-error"
+                                data-error-for="grade"></span>
+
+                        </div>
+
+
+
+                        <!-- Stream Selection -->
+                        <div class="form-group full hidden"
+                            id="stream-group">
+
+                            <label for="stream">Choose Your Stream *</label>
+
+                            <select class="form-control"
+                                id="stream" name="stream">
+
+                                <option value="">Select stream</option>
+                                <option value="Natural Science">
+                                    Natural Science
+                                </option>
+
+                                <option value="Social Science">
+                                    Social Science
+                                </option>
+
+                            </select>
+
+                            <span class="form-error"
+                                data-error-for="stream"></span>
+
+                        </div>
+
+
+
+                        <!-- Emergency Contact Name -->
+                        <div class="form-group">
+
+                            <label for="emergency-name">
+                                Emergency Contact Name *
+                            </label>
+
+                            <input type="text"
+                                class="form-control"
+                                id="emergency-name"
+                                name="emergencyName"
+                                placeholder="Enter contact person's name"
+                                required>
+
+                            <span class="form-error"
+                                data-error-for="emergency-name"></span>
+
+                        </div>
+
+
+
+                        <!-- Relationship -->
+                        <div class="form-group">
+
+                            <label for="relationship">
+                                Relationship *
+                            </label>
+
+                            <input type="text"
+                                class="form-control"
+                                id="relationship"
+                                name="relationship"
+                                placeholder="Example: Father or Mother"
+                                required>
+
+                            <span class="form-error"
+                                data-error-for="relationship"></span>
+
+                        </div>
+
+
+
+                        <!-- Emergency Phone -->
+                        <div class="form-group full">
+
+                            <label for="emergency-phone">
+                                Emergency Contact Phone *
+                            </label>
+
+                            <input type="tel"
+                                class="form-control"
+                                id="emergency-phone"
+                                name="emergencyPhone"
+                                placeholder="Enter emergency phone number"
+                                required>
+
+                            <span class="form-error"
+                                data-error-for="emergency-phone"></span>
+
+                        </div>
+
+
+                    </div>
+
+
+
+                    <!-- Form Buttons -->
+                    <div class="form-actions">
+
+                        <button class="btn btn-primary" type="submit">
+                            Submit Application
+                        </button>
+
+                        <button class="btn btn-secondary" type="reset">
+                            Clear Form
+                        </button>
+
+                    </div>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- Footer Section -->
+    <footer class="site-footer">
+
+        <div class="container">
+
+            <div class="footer-grid">
+
+
+                <!-- School Information -->
+                <div>
+
+                    <h3>Nibrete Buzuneh School</h3>
+
+                    <p>Secondary and Preparatory Education</p>
+
+                </div>
+
+
+                <!-- Quick Links -->
+                <div>
+
+                    <h3>Quick Links</h3>
+
+                    <div class="footer-links">
+
+                        <a href="academics.html">Academics</a>
+                        <a href="contact.html">Contact</a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Additional Information -->
+                <div>
+
+                    <h3>Admission Information</h3>
+
+                    <p>
+                        Visit the school administration for
+                        more information about admission.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- Copyright -->
+            <div class="copyright">
+
+                &copy; <span data-year></span>
+                Nibrete Buzuneh School. All Rights Reserved.
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+
+    <!-- External JavaScript Files -->
+    <script src="../javascript/main.js"></script>
+    <script src="../javascript/admission.js"></script>
+
+</body>
+</html>
+```
